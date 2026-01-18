@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-gradients-image-3
+gradients-image-4
 """
 
 import argparse
